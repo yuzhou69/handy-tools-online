@@ -75,11 +75,13 @@
         var pw = generatePassword(len, opts, secureRandom);
         if (!pw) {
           res.textContent = 'Tick at least one character set.';
+           res.classList.add('show');
           return;
         }
         var bits = entropyBits(len, opts);
         res.innerHTML = '<strong class="pw-output">' + pw.replace(/</g, '&lt;') + '</strong><br>' +
           'Length ' + len + ' · about ' + Math.round(bits) + ' bits of entropy · ' + strengthLabel(bits) + '.';
+         res.classList.add('show');
       });
       var copyBtn = document.getElementById('copy-password');
       if (copyBtn) {
