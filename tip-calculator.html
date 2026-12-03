@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tip Calculator — Tip, Total &amp; Split the Bill</title>
+<meta name="description" content="Free tip calculator: enter the bill, pick a tip percentage and split it between friends to see the tip, the total and what each person pays.">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Tip Calculator","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Calculate the tip, the total bill and each person's share when splitting the bill."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How much should I tip at a restaurant in the US?","acceptedAnswer":{"@type":"Answer","text":"15–20% is the usual range for table service in the US, with 20% the common default for good service. Takeout is often 10% or a few dollars, and counter service is optional."}},
+{"@type":"Question","name":"Should I tip on the total before or after tax?","acceptedAnswer":{"@type":"Answer","text":"Either is accepted, but the common convention is to tip on the pre-tax subtotal. Tipping on the after-tax total adds roughly another 1–2% on a typical bill."}},
+{"@type":"Question","name":"How do I split a bill evenly?","acceptedAnswer":{"@type":"Answer","text":"Add the tip to the bill, then divide the total by the number of people. On a $100 bill with a 15% tip split 2 ways, each person pays $57.50."}},
+{"@type":"Question","name":"What if the service was bad?","acceptedAnswer":{"@type":"Answer","text":"A smaller tip (around 10%) is the usual way to signal poor service while still acknowledging the work. Zero is rare and usually reserved for a serious failure, and it is worth telling the manager what went wrong."}}
+]}
+</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="logo" href="index.html">Everyday<span>Tools</span></a>
+  <nav class="main">
+    <a href="percentage-calculator.html">Percentage Calculator</a>
+    <a href="word-counter.html">Word Counter</a>
+    <a href="age-calculator.html">Age Calculator</a>
+    <a href="bmi-calculator.html">BMI Calculator</a>
+    <a href="mortgage-calculator.html">Mortgage Calculator</a>
+    <a href="unit-converter.html">Unit Converter</a>
+    <a href="compound-interest.html">Compound Interest</a>
+    <a href="tip-calculator.html" aria-current="page">Tip Calculator</a>
+    <a href="password-generator.html">Password Generator</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+  <h1>Tip Calculator</h1>
+  <p class="lede">Enter the bill, pick a tip percentage and split it between friends — the tip, the total and each person's share, worked out instantly.</p>
+
+  <div class="card">
+    <div class="row">
+      <div><label for="tip-bill">Bill amount ($)</label><input type="number" id="tip-bill" placeholder="e.g. 100" step="0.01"></div>
+      <div><label for="tip-percent">Tip (%)</label><input type="number" id="tip-percent" placeholder="e.g. 15" step="0.5"></div>
+    </div>
+    <div class="row">
+      <div><label for="tip-people">Split between (people)</label><input type="number" id="tip-people" placeholder="e.g. 2" value="1"></div>
+      <div></div>
+    </div>
+    <button id="calc-tip">Calculate tip</button>
+    <div class="result" id="res-tip" role="status"></div>
+  </div>
+
+  <h2>The math</h2>
+  <p>Three steps, all simple arithmetic:</p>
+  <span class="formula">Tip = Bill × Tip% ÷ 100 &nbsp;·&nbsp; Total = Bill + Tip &nbsp;·&nbsp; Each pays = Total ÷ People</span>
+
+  <h2>Worked examples</h2>
+  <table>
+    <tr><th>Bill</th><th>Tip</th><th>Total</th><th>Each (2 people)</th></tr>
+    <tr><td>$100 at 15%</td><td>$15.00</td><td>$115.00</td><td>$57.50</td></tr>
+    <tr><td>$86.40 at 20%</td><td>$17.28</td><td>$103.68</td><td>$51.84</td></tr>
+    <tr><td>$50 at 0%</td><td>$0.00</td><td>$50.00</td><td>$25.00</td></tr>
+    <tr><td>$240 at 18%, 4 people</td><td>$43.20</td><td>$283.20</td><td>$70.80</td></tr>
+  </table>
+  <p>Rounding tip: if the numbers come out uneven, round each person's share up to the next whole dollar and let the extra cover the change.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>How much should I tip at a restaurant in the US?</summary>
+      <p>15–20% is the usual range for table service in the US, with 20% the common default for good service. Takeout is often 10% or a few dollars, and counter service is optional.</p></details>
+    <details><summary>Should I tip on the total before or after tax?</summary>
+      <p>Either is accepted, but the common convention is to tip on the pre-tax subtotal. Tipping on the after-tax total adds roughly another 1–2% on a typical bill.</p></details>
+    <details><summary>How do I split a bill evenly?</summary>
+      <p>Add the tip to the bill, then divide the total by the number of people. On a $100 bill with a 15% tip split 2 ways, each person pays $57.50.</p></details>
+    <details><summary>What if the service was bad?</summary>
+      <p>A smaller tip (around 10%) is the usual way to signal poor service while still acknowledging the work. Zero is rare and usually reserved for a serious failure, and it is worth telling the manager what went wrong.</p></details>
+  </div>
+
+  <h2>More tools</h2>
+  <p>Try the <a href="percentage-calculator.html">Percentage Calculator</a> or the <a href="compound-interest.html">Compound Interest Calculator</a>.</p>
+</div></main>
+<footer class="site"><div class="wrap">
+  <a href="index.html">Everyday Tools</a> — free online calculators &amp; text tools. All calculations run locally in your browser.
+</div></footer>
+<script src="tip-calculator.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Compound Interest Calculator — Future Value &amp; Growth Over Time</title>
+<meta name="description" content="Free compound interest calculator: enter the starting amount, annual interest rate, term and compounding frequency to see the future value, total interest earned and a year-by-year balance table.">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Compound Interest Calculator","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Calculate compound interest growth: future value, total interest earned and a year-by-year balance table."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How is compound interest calculated?","acceptedAnswer":{"@type":"Answer","text":"Future value = P × (1 + r/n)^(n×t), where P is the starting amount, r is the annual rate as a decimal, n is how many times interest compounds per year, and t is the number of years."}},
+{"@type":"Question","name":"What is the difference between compounding monthly and annually?","acceptedAnswer":{"@type":"Answer","text":"Compounding more often earns slightly more, because interest starts earning interest sooner. On $10,000 at 5% for 10 years, annual compounding gives $16,288.95 while monthly compounding gives $16,470.09 — about $181 more."}},
+{"@type":"Question","name":"Does this include regular deposits?","acceptedAnswer":{"@type":"Answer","text":"No. This calculator grows one lump sum only. Adding regular monthly deposits on top would grow the balance faster."}},
+{"@type":"Question","name":"What happens with a 0% interest rate?","acceptedAnswer":{"@type":"Answer","text":"The balance never grows: the future value equals the starting amount and total interest is $0."}}
+]}
+</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="logo" href="index.html">Everyday<span>Tools</span></a>
+  <nav class="main">
+    <a href="percentage-calculator.html">Percentage Calculator</a>
+    <a href="word-counter.html">Word Counter</a>
+    <a href="age-calculator.html">Age Calculator</a>
+    <a href="bmi-calculator.html">BMI Calculator</a>
+    <a href="mortgage-calculator.html">Mortgage Calculator</a>
+    <a href="unit-converter.html">Unit Converter</a>
+    <a href="compound-interest.html" aria-current="page">Compound Interest</a>
+    <a href="tip-calculator.html">Tip Calculator</a>
+    <a href="password-generator.html">Password Generator</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+  <h1>Compound Interest Calculator</h1>
+  <p class="lede">See how a lump sum grows when interest earns interest — enter the starting amount, annual rate, term and how often interest compounds.</p>
+
+  <div class="card">
+    <div class="row">
+      <div><label for="ci-principal">Starting amount ($)</label><input type="number" id="ci-principal" placeholder="e.g. 10000"></div>
+      <div><label for="ci-rate">Annual interest rate (%)</label><input type="number" id="ci-rate" placeholder="e.g. 5" step="0.01"></div>
+    </div>
+    <div class="row">
+      <div><label for="ci-years">Term (years)</label><input type="number" id="ci-years" placeholder="e.g. 10"></div>
+      <div><label for="ci-frequency">Compounds</label>
+        <select id="ci-frequency">
+          <option value="1">Annually</option>
+          <option value="2">Semi-annually</option>
+          <option value="4">Quarterly</option>
+          <option value="12" selected>Monthly</option>
+          <option value="365">Daily</option>
+        </select>
+      </div>
+    </div>
+    <button id="calc-compound">Calculate growth</button>
+    <div class="result" id="res-compound" role="status"></div>
+  </div>
+
+  <h2>The formula</h2>
+  <p>Interest is added to the balance, and then the next round of interest is charged on the larger balance:</p>
+  <span class="formula">A = P × (1 + r ÷ n)^(n × t)</span>
+  <p>where <strong>P</strong> is the starting amount, <strong>r</strong> is the annual rate as a decimal, <strong>n</strong> is how many times interest compounds per year and <strong>t</strong> is the number of years. The total interest earned is <strong>A − P</strong>.</p>
+
+  <h2>Worked examples</h2>
+  <table>
+    <tr><th>Starting amount</th><th>Future value</th><th>Interest earned</th></tr>
+    <tr><td>$10,000 at 5% for 10 years, annual</td><td>$16,288.95</td><td>$6,288.95</td></tr>
+    <tr><td>$10,000 at 5% for 10 years, monthly</td><td>$16,470.09</td><td>$6,470.09</td></tr>
+    <tr><td>$5,000 at 0% for 7 years</td><td>$5,000.00</td><td>$0.00</td></tr>
+    <tr><td>$1,000 at 7% for 20 years, annual</td><td>$3,869.68</td><td>$2,869.68</td></tr>
+  </table>
+  <p>Time does most of the work: at 7% a sum roughly doubles every 10 years, so the last decade adds more than the first two combined.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>How is compound interest calculated?</summary>
+      <p>Future value = P × (1 + r/n)^(n×t), where P is the starting amount, r is the annual rate as a decimal, n is how many times interest compounds per year, and t is the number of years.</p></details>
+    <details><summary>What is the difference between compounding monthly and annually?</summary>
+      <p>Compounding more often earns slightly more, because interest starts earning interest sooner. On $10,000 at 5% for 10 years, annual compounding gives $16,288.95 while monthly compounding gives $16,470.09 — about $181 more.</p></details>
+    <details><summary>Does this include regular deposits?</summary>
+      <p>No. This calculator grows one lump sum only. Adding regular monthly deposits on top would grow the balance faster.</p></details>
+    <details><summary>What happens with a 0% interest rate?</summary>
+      <p>The balance never grows: the future value equals the starting amount and total interest is $0.</p></details>
+  </div>
+
+  <h2>More tools</h2>
+  <p>Try the <a href="mortgage-calculator.html">Mortgage Calculator</a> or the <a href="percentage-calculator.html">Percentage Calculator</a>.</p>
+</div></main>
+<footer class="site"><div class="wrap">
+  <a href="index.html">Everyday Tools</a> — free online calculators &amp; text tools. All calculations run locally in your browser.
+</div></footer>
+<script src="compound-interest.js"></script>
+</body>
+</html>
