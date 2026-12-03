@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Age Calculator — Exact Age in Years, Months &amp; Days</title>
+<meta name="description" content="Free age calculator: enter a date of birth to get an exact age in years, months and days, total days lived, the weekday you were born and your next birthday countdown.">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Age Calculator","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Calculate exact age in years, months and days from a date of birth, with total days lived and next birthday countdown."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How is exact age in years, months and days calculated?","acceptedAnswer":{"@type":"Answer","text":"Start from the difference in years, months and days between the two dates. If the day of the month has not been reached yet, borrow the days of the previous month; if the birth month has not been reached this year, borrow a year. This is the same method used on official forms."}},
+{"@type":"Question","name":"How many days old am I?","acceptedAnswer":{"@type":"Answer","text":"Count the days between your birth date and today. Someone who is 30 years old has lived roughly 10,950 days, plus about 7 or 8 leap days — this calculator gives the exact figure."}},
+{"@type":"Question","name":"Can I calculate age at a past or future date?","acceptedAnswer":{"@type":"Answer","text":"Yes. Change the 'age at date' field to any date — for example a school enrollment cutoff or a retirement date — and the calculator shows the exact age on that day."}},
+{"@type":"Question","name":"How does the calculator handle leap-day birthdays?","acceptedAnswer":{"@type":"Answer","text":"For someone born on February 29, the next-birthday calculation uses February 28 in non-leap years, the most common convention."}}
+]}
+</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="logo" href="index.html">Everyday<span>Tools</span></a>
+  <nav class="main">
+    <a href="percentage-calculator.html">Percentage Calculator</a>
+    <a href="word-counter.html">Word Counter</a>
+    <a href="age-calculator.html" aria-current="page">Age Calculator</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+  <h1>Age Calculator</h1>
+  <p class="lede">Enter a date of birth to see an exact age in years, months and days — plus total days lived, the weekday of birth, and a countdown to the next birthday.</p>
+
+  <div class="card">
+    <div class="row">
+      <div><label for="dob">Date of birth</label><input type="date" id="dob"></div>
+      <div><label for="age-at">Age at date</label><input type="date" id="age-at"></div>
+    </div>
+    <button id="calc-age">Calculate age</button>
+    <div class="result" id="res-age" role="status"></div>
+    <p class="note">The “age at” date is set to today — change it to check age on any other date, past or future.</p>
+  </div>
+
+  <h2>How exact age is calculated</h2>
+  <p>An exact age is more than a subtraction of years, because months have different lengths. The standard method works like a subtraction with borrowing:</p>
+  <p>1. Subtract the years, months and days separately.<br>
+     2. If the days go below zero, borrow the number of days in the previous month.<br>
+     3. If the months go below zero, borrow a year (12 months).</p>
+  <p><strong>Example:</strong> born June 15, 1990, measured on December 3, 2026. Days: 3 − 15 goes below zero, so borrow November's 30 days → 33 − 15 = 18 days, and months drop to 11 − 6 = 5. Years: 2026 − 1990 = 36. The exact age is <strong>36 years, 5 months, 18 days</strong>.</p>
+
+  <h2>Age milestones in days</h2>
+  <table>
+    <tr><th>Milestone</th><th>Days lived</th></tr>
+    <tr><td>1 year old</td><td>365 (or 366 across a leap day)</td></tr>
+    <tr><td>10 years old</td><td>about 3,652</td></tr>
+    <tr><td>10,000 days</td><td>about 27 years, 4 months</td></tr>
+    <tr><td>18 years old</td><td>about 6,574</td></tr>
+    <tr><td>20,000 days</td><td>about 54 years, 9 months</td></tr>
+    <tr><td>30,000 days</td><td>about 82 years, 1 month</td></tr>
+  </table>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>How is exact age in years, months and days calculated?</summary>
+      <p>Start from the difference in years, months and days between the two dates. If the day of the month has not been reached yet, borrow the days of the previous month; if the birth month has not been reached this year, borrow a year. This is the same method used on official forms.</p></details>
+    <details><summary>How many days old am I?</summary>
+      <p>Count the days between your birth date and today. Someone who is 30 years old has lived roughly 10,950 days, plus about 7 or 8 leap days — this calculator gives the exact figure.</p></details>
+    <details><summary>Can I calculate age at a past or future date?</summary>
+      <p>Yes. Change the “age at” field to any date — for example a school enrollment cutoff or a retirement date — and the calculator shows the exact age on that day.</p></details>
+    <details><summary>How does the calculator handle leap-day birthdays?</summary>
+      <p>For someone born on February 29, the next-birthday calculation uses February 28 in non-leap years, the most common convention.</p></details>
+  </div>
+
+  <h2>More tools</h2>
+  <p>Try the <a href="percentage-calculator.html">Percentage Calculator</a> or the <a href="word-counter.html">Word Counter</a>.</p>
+</div></main>
+<footer class="site"><div class="wrap">
+  <a href="index.html">Everyday Tools</a> — free online calculators &amp; text tools. All calculations run locally in your browser.
+</div></footer>
+<script src="age.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Word Counter — Count Words, Characters, Sentences &amp; Reading Time</title>
+<meta name="description" content="Free online word counter: count words, characters, sentences and paragraphs as you type, plus reading time, speaking time and keyword density. No sign-up.">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Word Counter","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Count words, characters, sentences and paragraphs in any text, with reading time, speaking time and most-used words."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How does the word counter count words?","acceptedAnswer":{"@type":"Answer","text":"A word is any run of characters separated by spaces or line breaks. Hyphenated words like 'well-known' count as one word, and numbers count as words too."}},
+{"@type":"Question","name":"How long does it take to read 1,000 words?","acceptedAnswer":{"@type":"Answer","text":"At an average reading speed of about 200 words per minute, 1,000 words take roughly 5 minutes to read and about 7–8 minutes to speak aloud at a typical 130 words per minute."}},
+{"@type":"Question","name":"Is my text uploaded anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. The counter runs entirely in your browser using JavaScript. Your text never leaves your device."}},
+{"@type":"Question","name":"What is a good word count for an essay or blog post?","acceptedAnswer":{"@type":"Answer","text":"School essays are often 500–1,000 words, while in-depth blog posts commonly run 1,500–2,500 words. Requirements vary — always follow the limit given by your teacher, editor or platform."}}
+]}
+</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="logo" href="index.html">Everyday<span>Tools</span></a>
+  <nav class="main">
+    <a href="percentage-calculator.html">Percentage Calculator</a>
+    <a href="word-counter.html" aria-current="page">Word Counter</a>
+    <a href="age-calculator.html">Age Calculator</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+  <h1>Word Counter</h1>
+  <p class="lede">Paste or type your text below — word, character, sentence and paragraph counts update as you type, together with estimated reading and speaking time.</p>
+
+  <div class="card">
+    <label for="wc-input">Your text</label>
+    <textarea id="wc-input" placeholder="Start typing or paste your text here…"></textarea>
+    <div class="stats">
+      <div class="stat"><div class="num" id="st-words">0</div><div class="lbl">Words</div></div>
+      <div class="stat"><div class="num" id="st-chars">0</div><div class="lbl">Characters</div></div>
+      <div class="stat"><div class="num" id="st-chars-ns">0</div><div class="lbl">Characters (no spaces)</div></div>
+      <div class="stat"><div class="num" id="st-sentences">0</div><div class="lbl">Sentences</div></div>
+      <div class="stat"><div class="num" id="st-paragraphs">0</div><div class="lbl">Paragraphs</div></div>
+      <div class="stat"><div class="num" id="st-reading">0 sec</div><div class="lbl">Reading time</div></div>
+      <div class="stat"><div class="num" id="st-speaking">0 sec</div><div class="lbl">Speaking time</div></div>
+      <div class="stat"><div class="num" id="st-longest">—</div><div class="lbl">Longest word</div></div>
+    </div>
+    <div id="top-words-wrap" style="display:none">
+      <h3>Most used words</h3>
+      <table>
+        <tr><th>Word</th><th>Count</th><th>Density</th></tr>
+        <tbody id="top-words"></tbody>
+      </table>
+    </div>
+    <p class="note">Your text is processed locally in your browser and is never uploaded.</p>
+  </div>
+
+  <h2>How the counts work</h2>
+  <p><strong>Words</strong> are groups of characters separated by spaces or line breaks — the same rule most editors and submission systems use. <strong>Characters</strong> counts everything including spaces; the “no spaces” figure excludes all whitespace. <strong>Sentences</strong> are counted at each period, question mark or exclamation mark. <strong>Reading time</strong> assumes an average adult reading speed of about 200 words per minute, and <strong>speaking time</strong> about 130 words per minute, a comfortable pace for presentations.</p>
+
+  <h2>Common word count targets</h2>
+  <table>
+    <tr><th>Writing task</th><th>Typical length</th></tr>
+    <tr><td>Tweet / short post</td><td>up to 280 characters</td></tr>
+    <tr><td>Cover letter</td><td>250–400 words</td></tr>
+    <tr><td>School essay</td><td>500–1,000 words</td></tr>
+    <tr><td>Blog post</td><td>1,000–2,500 words</td></tr>
+    <tr><td>Short story</td><td>1,000–7,500 words</td></tr>
+    <tr><td>Novel</td><td>50,000–100,000 words</td></tr>
+    <tr><td>10-minute speech</td><td>about 1,300 words</td></tr>
+  </table>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>How does the word counter count words?</summary>
+      <p>A word is any run of characters separated by spaces or line breaks. Hyphenated words like “well-known” count as one word, and numbers count as words too.</p></details>
+    <details><summary>How long does it take to read 1,000 words?</summary>
+      <p>At an average reading speed of about 200 words per minute, 1,000 words take roughly 5 minutes to read and about 7–8 minutes to speak aloud at a typical 130 words per minute.</p></details>
+    <details><summary>Is my text uploaded anywhere?</summary>
+      <p>No. The counter runs entirely in your browser using JavaScript. Your text never leaves your device.</p></details>
+    <details><summary>What is a good word count for an essay or blog post?</summary>
+      <p>School essays are often 500–1,000 words, while in-depth blog posts commonly run 1,500–2,500 words. Requirements vary — always follow the limit given by your teacher, editor or platform.</p></details>
+  </div>
+
+  <h2>More tools</h2>
+  <p>Try the <a href="percentage-calculator.html">Percentage Calculator</a> or the <a href="age-calculator.html">Age Calculator</a>.</p>
+</div></main>
+<footer class="site"><div class="wrap">
+  <a href="index.html">Everyday Tools</a> — free online calculators &amp; text tools. All calculations run locally in your browser.
+</div></footer>
+<script src="word-counter.js"></script>
+</body>
+</html>
