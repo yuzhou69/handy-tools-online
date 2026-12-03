@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BMI Calculator — Body Mass Index &amp; Healthy Weight Range</title>
+<meta name="description" content="Free BMI calculator: enter your weight and height in metric or imperial units to get your body mass index, weight category and the healthy weight range for your height.">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"BMI Calculator","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Calculate body mass index (BMI) from weight and height, with weight category and healthy weight range."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How is BMI calculated?","acceptedAnswer":{"@type":"Answer","text":"Divide weight in kilograms by height in metres squared: BMI = kg / m². In imperial units, multiply weight in pounds by 703 and divide by height in inches squared."}},
+{"@type":"Question","name":"What is a healthy BMI?","acceptedAnswer":{"@type":"Answer","text":"The World Health Organization defines a healthy BMI as 18.5 to 24.9. Below 18.5 is underweight, 25 to 29.9 is overweight, and 30 or above is classed as obese."}},
+{"@type":"Question","name":"Is BMI accurate for everyone?","acceptedAnswer":{"@type":"Answer","text":"No. BMI does not distinguish muscle from fat, so very muscular people can score as overweight, and it does not account for age, sex or where fat is carried. Treat it as a screening tool, not a diagnosis."}},
+{"@type":"Question","name":"What is a healthy weight for my height?","acceptedAnswer":{"@type":"Answer","text":"Multiply your height in metres squared by 18.5 and by 24.9. For a height of 175 cm (1.75 m), that gives 56.7 to 76.3 kg — the weight range that keeps BMI between 18.5 and 24.9."}}
+]}
+</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="logo" href="index.html">Everyday<span>Tools</span></a>
+  <nav class="main">
+    <a href="percentage-calculator.html">Percentage Calculator</a>
+    <a href="word-counter.html">Word Counter</a>
+    <a href="age-calculator.html">Age Calculator</a>
+    <a href="bmi-calculator.html" aria-current="page">BMI Calculator</a>
+    <a href="mortgage-calculator.html">Mortgage Calculator</a>
+    <a href="unit-converter.html">Unit Converter</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+  <h1>BMI Calculator</h1>
+  <p class="lede">Enter your weight and height to get your body mass index (BMI), your weight category, and the healthy weight range for your height — in metric or imperial units.</p>
+
+  <div class="card">
+    <div class="row">
+      <div><label for="unit-system">Units</label>
+        <select id="unit-system">
+          <option value="metric">Metric (kg, cm)</option>
+          <option value="imperial">Imperial (lb, ft/in)</option>
+        </select>
+      </div>
+    </div>
+    <div id="metric-inputs">
+      <div class="row">
+        <div><label for="weight-kg">Weight (kg)</label><input type="number" id="weight-kg" placeholder="e.g. 70"></div>
+        <div><label for="height-cm">Height (cm)</label><input type="number" id="height-cm" placeholder="e.g. 175"></div>
+      </div>
+    </div>
+    <div id="imperial-inputs" style="display:none">
+      <div class="row">
+        <div><label for="weight-lb">Weight (lb)</label><input type="number" id="weight-lb" placeholder="e.g. 154"></div>
+        <div><label for="height-ft">Height (ft)</label><input type="number" id="height-ft" placeholder="e.g. 5"></div>
+      </div>
+      <div class="row">
+        <div><label for="height-in">Height (in)</label><input type="number" id="height-in" placeholder="e.g. 9"></div>
+        <div></div>
+      </div>
+    </div>
+    <button id="calc-bmi">Calculate BMI</button>
+    <div class="result" id="res-bmi" role="status"></div>
+  </div>
+
+  <h2>The formula</h2>
+  <p><strong>Metric</strong> — weight in kilograms divided by height in metres squared:</p>
+  <span class="formula">BMI = weight (kg) ÷ height (m)²</span>
+  <p><strong>Imperial</strong> — the same ratio, with 703 converting pounds per square inch to kg/m²:</p>
+  <span class="formula">BMI = 703 × weight (lb) ÷ height (in)²</span>
+
+  <h2>BMI categories (WHO)</h2>
+  <table>
+    <tr><th>BMI</th><th>Category</th></tr>
+    <tr><td>Below 18.5</td><td>Underweight</td></tr>
+    <tr><td>18.5 – 24.9</td><td>Healthy weight</td></tr>
+    <tr><td>25.0 – 29.9</td><td>Overweight</td></tr>
+    <tr><td>30.0 and above</td><td>Obese</td></tr>
+  </table>
+
+  <h2>Worked examples</h2>
+  <table>
+    <tr><th>Person</th><th>Calculation</th><th>BMI</th><th>Category</th></tr>
+    <tr><td>70 kg, 175 cm</td><td>70 ÷ 1.75²</td><td>22.9</td><td>Healthy weight</td></tr>
+    <tr><td>154 lb, 5 ft 9 in</td><td>703 × 154 ÷ 69²</td><td>22.7</td><td>Healthy weight</td></tr>
+    <tr><td>100 kg, 200 cm</td><td>100 ÷ 2.00²</td><td>25.0</td><td>Overweight</td></tr>
+    <tr><td>90 kg, 160 cm</td><td>90 ÷ 1.60²</td><td>35.2</td><td>Obese</td></tr>
+  </table>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>How is BMI calculated?</summary>
+      <p>Divide weight in kilograms by height in metres squared: BMI = kg / m². In imperial units, multiply weight in pounds by 703 and divide by height in inches squared.</p></details>
+    <details><summary>What is a healthy BMI?</summary>
+      <p>The World Health Organization defines a healthy BMI as 18.5 to 24.9. Below 18.5 is underweight, 25 to 29.9 is overweight, and 30 or above is classed as obese.</p></details>
+    <details><summary>Is BMI accurate for everyone?</summary>
+      <p>No. BMI does not distinguish muscle from fat, so very muscular people can score as overweight, and it does not account for age, sex or where fat is carried. Treat it as a screening tool, not a diagnosis.</p></details>
+    <details><summary>What is a healthy weight for my height?</summary>
+      <p>Multiply your height in metres squared by 18.5 and by 24.9. For a height of 175 cm (1.75 m), that gives 56.7 to 76.3 kg — the weight range that keeps BMI between 18.5 and 24.9.</p></details>
+  </div>
+
+  <h2>More tools</h2>
+  <p>Try the <a href="age-calculator.html">Age Calculator</a> or the <a href="mortgage-calculator.html">Mortgage Calculator</a>.</p>
+</div></main>
+<footer class="site"><div class="wrap">
+  <a href="index.html">Everyday Tools</a> — free online calculators &amp; text tools. All calculations run locally in your browser.
+</div></footer>
+<script src="bmi.js"></script>
+</body>
+</html>

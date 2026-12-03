@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mortgage Calculator — Monthly Payment, Total Interest &amp; Schedule</title>
+<meta name="description" content="Free mortgage calculator: enter the loan amount, annual interest rate and term to get the monthly payment, total interest, total paid and a month-by-month breakdown of the first year.">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Mortgage Calculator","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Calculate monthly mortgage payments, total interest and total paid, with a first-year amortization schedule."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How is a monthly mortgage payment calculated?","acceptedAnswer":{"@type":"Answer","text":"With a fixed rate, the monthly payment is P × r × (1 + r)^n / ((1 + r)^n − 1), where P is the loan amount, r is the monthly interest rate (annual rate divided by 12) and n is the number of monthly payments."}},
+{"@type":"Question","name":"Why is most of my first payment interest?","acceptedAnswer":{"@type":"Answer","text":"Interest each month is charged on the remaining balance. Early on the balance is at its largest, so most of the fixed payment goes to interest; as the balance falls, more of each payment goes to principal."}},
+{"@type":"Question","name":"What happens with a 0% interest rate?","acceptedAnswer":{"@type":"Answer","text":"The monthly payment is simply the loan amount divided by the number of months, and total interest is zero. A $100,000 loan over 10 years at 0% costs $833.33 a month."}},
+{"@type":"Question","name":"Does this include taxes and insurance?","acceptedAnswer":{"@type":"Answer","text":"No. This calculator covers principal and interest only. Real mortgage bills often add property tax, homeowner's insurance and, for small deposits, private mortgage insurance on top."}}
+]}
+</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="logo" href="index.html">Everyday<span>Tools</span></a>
+  <nav class="main">
+    <a href="percentage-calculator.html">Percentage Calculator</a>
+    <a href="word-counter.html">Word Counter</a>
+    <a href="age-calculator.html">Age Calculator</a>
+    <a href="bmi-calculator.html">BMI Calculator</a>
+    <a href="mortgage-calculator.html" aria-current="page">Mortgage Calculator</a>
+    <a href="unit-converter.html">Unit Converter</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+  <h1>Mortgage Calculator</h1>
+  <p class="lede">Enter the loan amount, annual interest rate and term to see the monthly payment, the total interest and the total paid — plus a month-by-month breakdown of the first year.</p>
+
+  <div class="card">
+    <div class="row">
+      <div><label for="loan-amount">Loan amount ($)</label><input type="number" id="loan-amount" placeholder="e.g. 200000"></div>
+      <div><label for="loan-rate">Annual interest rate (%)</label><input type="number" id="loan-rate" placeholder="e.g. 6" step="0.01"></div>
+    </div>
+    <div class="row">
+      <div><label for="loan-years">Loan term (years)</label><input type="number" id="loan-years" placeholder="e.g. 30"></div>
+      <div></div>
+    </div>
+    <button id="calc-mortgage">Calculate payment</button>
+    <div class="result" id="res-mortgage" role="status"></div>
+  </div>
+
+  <h2>The formula</h2>
+  <p>With a fixed rate, the monthly payment is set so the loan is exactly paid off after the last payment:</p>
+  <span class="formula">M = P × r × (1 + r)^n ÷ ((1 + r)^n − 1)</span>
+  <p>where <strong>P</strong> is the loan amount, <strong>r</strong> is the monthly rate (annual rate ÷ 12) and <strong>n</strong> is the number of monthly payments. With a 0% rate the formula simplifies to <strong>M = P ÷ n</strong>.</p>
+
+  <h2>Worked examples</h2>
+  <table>
+    <tr><th>Loan</th><th>Monthly payment</th><th>Total interest</th></tr>
+    <tr><td>$200,000 at 6% for 30 years</td><td>$1,199.10</td><td>$231,676.38</td></tr>
+    <tr><td>$200,000 at 6% for 15 years</td><td>$1,687.71</td><td>$103,788.46</td></tr>
+    <tr><td>$100,000 at 0% for 10 years</td><td>$833.33</td><td>$0.00</td></tr>
+    <tr><td>$10,000 at 12% for 1 year</td><td>$888.49</td><td>$661.85</td></tr>
+  </table>
+  <p>Halving the term from 30 to 15 years raises the payment by about 41% but cuts the total interest by more than half — the classic trade-off.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>How is a monthly mortgage payment calculated?</summary>
+      <p>With a fixed rate, the monthly payment is P × r × (1 + r)^n / ((1 + r)^n − 1), where P is the loan amount, r is the monthly interest rate (annual rate divided by 12) and n is the number of monthly payments.</p></details>
+    <details><summary>Why is most of my first payment interest?</summary>
+      <p>Interest each month is charged on the remaining balance. Early on the balance is at its largest, so most of the fixed payment goes to interest; as the balance falls, more of each payment goes to principal.</p></details>
+    <details><summary>What happens with a 0% interest rate?</summary>
+      <p>The monthly payment is simply the loan amount divided by the number of months, and total interest is zero. A $100,000 loan over 10 years at 0% costs $833.33 a month.</p></details>
+    <details><summary>Does this include taxes and insurance?</summary>
+      <p>No. This calculator covers principal and interest only. Real mortgage bills often add property tax, homeowner's insurance and, for small deposits, private mortgage insurance on top.</p></details>
+  </div>
+
+  <h2>More tools</h2>
+  <p>Try the <a href="percentage-calculator.html">Percentage Calculator</a> or the <a href="bmi-calculator.html">BMI Calculator</a>.</p>
+</div></main>
+<footer class="site"><div class="wrap">
+  <a href="index.html">Everyday Tools</a> — free online calculators &amp; text tools. All calculations run locally in your browser.
+</div></footer>
+<script src="mortgage.js"></script>
+</body>
+</html>

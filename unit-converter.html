@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit Converter — Length, Weight &amp; Temperature</title>
+<meta name="description" content="Free unit converter: convert length (meters, kilometers, miles, feet, inches, centimeters), weight (kilograms, pounds, ounces, grams) and temperature (Celsius, Fahrenheit, Kelvin) instantly.">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Unit Converter","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Convert length, weight and temperature units: meters, kilometers, miles, feet, inches, kilograms, pounds, ounces, Celsius, Fahrenheit and Kelvin."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How many kilometers are in a mile?","acceptedAnswer":{"@type":"Answer","text":"One mile is exactly 1.609344 kilometers. Five kilometers is about 3.107 miles."}},
+{"@type":"Question","name":"How do I convert Celsius to Fahrenheit?","acceptedAnswer":{"@type":"Answer","text":"Multiply the Celsius value by 9/5 and add 32. So 20 °C is 20 × 9/5 + 32 = 68 °F. To go the other way, subtract 32 and multiply by 5/9."}},
+{"@type":"Question","name":"At what temperature are Celsius and Fahrenheit equal?","acceptedAnswer":{"@type":"Answer","text":"At −40 degrees. −40 °C is exactly −40 °F — the only point where the two scales cross."}},
+{"@type":"Question","name":"How many pounds are in a kilogram?","acceptedAnswer":{"@type":"Answer","text":"One kilogram is 2.20462 pounds, and one pound is 0.45359237 kilograms. Sixteen ounces make one pound."}}
+]}
+</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="logo" href="index.html">Everyday<span>Tools</span></a>
+  <nav class="main">
+    <a href="percentage-calculator.html">Percentage Calculator</a>
+    <a href="word-counter.html">Word Counter</a>
+    <a href="age-calculator.html">Age Calculator</a>
+    <a href="bmi-calculator.html">BMI Calculator</a>
+    <a href="mortgage-calculator.html">Mortgage Calculator</a>
+    <a href="unit-converter.html" aria-current="page">Unit Converter</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+  <h1>Unit Converter</h1>
+  <p class="lede">Convert length, weight and temperature instantly. Pick a category, enter a value, and the result updates as you type.</p>
+
+  <div class="card">
+    <div class="row">
+      <div><label for="conv-category">Category</label>
+        <select id="conv-category">
+          <option value="length">Length</option>
+          <option value="weight">Weight</option>
+          <option value="temperature">Temperature</option>
+        </select>
+      </div>
+      <div><label for="conv-value">Value</label><input type="number" id="conv-value" placeholder="e.g. 5" step="any"></div>
+    </div>
+    <div class="row">
+      <div><label for="conv-from">From</label><select id="conv-from"></select></div>
+      <div><label for="conv-to">To</label><select id="conv-to"></select></div>
+    </div>
+    <div class="result" id="res-conv" role="status"></div>
+  </div>
+
+  <h2>How conversions work</h2>
+  <p><strong>Length and weight</strong> are simple ratios: convert through the base unit (metres for length, kilograms for weight) using exact factors — for example 1 mile is exactly 1,609.344 metres and 1 pound is exactly 0.45359237 kilograms.</p>
+  <span class="formula">result = value × (from-unit in base units) ÷ (to-unit in base units)</span>
+  <p><strong>Temperature</strong> needs an offset as well as a scale, because the zero points differ. Celsius is the pivot:</p>
+  <span class="formula">°F = °C × 9/5 + 32 &nbsp;·&nbsp; K = °C + 273.15</span>
+
+  <h2>Common conversions</h2>
+  <table>
+    <tr><th>From</th><th>To</th></tr>
+    <tr><td>1 mile</td><td>1.609344 km</td></tr>
+    <tr><td>5 km</td><td>3.10686 miles</td></tr>
+    <tr><td>1 foot</td><td>12 inches / 30.48 cm</td></tr>
+    <tr><td>1 kilogram</td><td>2.20462 lb</td></tr>
+    <tr><td>16 ounces</td><td>1 pound</td></tr>
+    <tr><td>0 °C</td><td>32 °F / 273.15 K</td></tr>
+    <tr><td>100 °C</td><td>212 °F / 373.15 K</td></tr>
+    <tr><td>−40 °C</td><td>−40 °F (the two scales meet here)</td></tr>
+  </table>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>How many kilometers are in a mile?</summary>
+      <p>One mile is exactly 1.609344 kilometers. Five kilometers is about 3.107 miles.</p></details>
+    <details><summary>How do I convert Celsius to Fahrenheit?</summary>
+      <p>Multiply the Celsius value by 9/5 and add 32. So 20 °C is 20 × 9/5 + 32 = 68 °F. To go the other way, subtract 32 and multiply by 5/9.</p></details>
+    <details><summary>At what temperature are Celsius and Fahrenheit equal?</summary>
+      <p>At −40 degrees. −40 °C is exactly −40 °F — the only point where the two scales cross.</p></details>
+    <details><summary>How many pounds are in a kilogram?</summary>
+      <p>One kilogram is 2.20462 pounds, and one pound is 0.45359237 kilograms. Sixteen ounces make one pound.</p></details>
+  </div>
+
+  <h2>More tools</h2>
+  <p>Try the <a href="bmi-calculator.html">BMI Calculator</a> or the <a href="mortgage-calculator.html">Mortgage Calculator</a>.</p>
+</div></main>
+<footer class="site"><div class="wrap">
+  <a href="index.html">Everyday Tools</a> — free online calculators &amp; text tools. All calculations run locally in your browser.
+</div></footer>
+<script src="unit-converter.js"></script>
+</body>
+</html>
