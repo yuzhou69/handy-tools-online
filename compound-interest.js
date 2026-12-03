@@ -43,6 +43,7 @@
         var res = document.getElementById('res-compound');
         if (!(p > 0) || isNaN(rate) || rate < 0 || !(years > 0) || !freq) {
           res.textContent = 'Enter a principal above 0, a rate of 0 or more, and a term above 0.';
+           res.classList.add('show');
           return;
         }
         var fv = futureValue(p, rate, years, freq);
@@ -59,6 +60,7 @@
           html += '</table>';
         }
         res.innerHTML = html;
+         res.classList.add('show');
       });
     });
   }
