@@ -44,6 +44,7 @@
         var res = document.getElementById('res-tip');
         if (!(bill > 0) || isNaN(pct) || pct < 0 || people < 1) {
           res.textContent = 'Enter a bill above $0, a tip of 0% or more, and at least 1 person.';
+           res.classList.add('show');
           return;
         }
         var tip = tipAmount(bill, pct);
@@ -52,6 +53,7 @@
           (people > 1
             ? 'Per person: ' + fmtMoney(total / people) + ' (tip ' + fmtMoney(tip / people) + ' each).'
             : 'One person pays the whole ' + fmtMoney(total) + '.');
+         res.classList.add('show');
       });
     });
   }
