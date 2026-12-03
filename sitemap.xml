@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Replace https://YOUR-DOMAIN.example/ with the real domain after publishing. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://YOUR-DOMAIN.example/</loc></url>
-  <url><loc>https://YOUR-DOMAIN.example/percentage-calculator.html</loc></url>
-  <url><loc>https://YOUR-DOMAIN.example/word-counter.html</loc></url>
-  <url><loc>https://YOUR-DOMAIN.example/age-calculator.html</loc></url>
+  <url><loc>https://yuzhou69.github.io/handy-tools-online/</loc></url>
+  <url><loc>https://yuzhou69.github.io/handy-tools-online/percentage-calculator.html</loc></url>
+  <url><loc>https://yuzhou69.github.io/handy-tools-online/word-counter.html</loc></url>
+  <url><loc>https://yuzhou69.github.io/handy-tools-online/age-calculator.html</loc></url>
+  <url><loc>https://yuzhou69.github.io/handy-tools-online/bmi-calculator.html</loc></url>
+  <url><loc>https://yuzhou69.github.io/handy-tools-online/mortgage-calculator.html</loc></url>
+  <url><loc>https://yuzhou69.github.io/handy-tools-online/unit-converter.html</loc></url>
 </urlset>
